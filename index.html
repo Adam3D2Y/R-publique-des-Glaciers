@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>République des Glaciers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top-blank">
+    <img src="assets/medias/logo.png" alt="Logo République des Glaciers" class="logo">
+    <div class="left-color"></div>
+    <div class="right-color"></div>
+</div>
+<header>
+    <!-- Barre gauche -->
+    <div class="left-bar"></div>
+
+    <!-- Vidéo à droite -->
+    <div class="video-container">
+        <video autoplay muted loop playsinline>
+            <source src="assets/medias/video.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+    </div>
+
+    <!-- Texte superposé -->
+    <div class="header-content">
+        <h1>République des Glaciers</h1>
+        <p>Une micronation innovante dédiée à la préservation glaciaire, la démocratie directe et l'harmonie avec les écosystèmes polaires.</p>
+    </div>
+</header>
+<div class="left-image"></div>
+ <section id="glacier">
+    <div class="container">
+        <h2>I</h2>
+        <p>La République Glaciaire est une micronation née de l’imagination et de la passion pour l’aventure. Fondée sur des valeurs de liberté, de créativité et de camaraderie, elle invite chacun à explorer un monde différent, où l’humour et la convivialité règnent en maître. Pas besoin de passeport, juste l’envie de faire partie d’un projet un peu givré, mais plein de cœur.</p>
+
+        <div class="intro-text">
+            <h2>Un monde de glace et de lumière</h2>
+            <p>La République des Glaciers s’étend au cœur des étendues polaires, unissant science, art et respect de la nature dans un projet inédit d’harmonie et de résilience.</p>
+            <a href="https://www.youtube.com/watch?v=bjbMb698E44" 
+               class="btn-documentaire" 
+               target="_blank" 
+               rel="noopener noreferrer">
+               Voir le documentaire
+            </a>
+        </div>
+
+        <!-- Nouvelle vidéo -->
+        <div class="body-video">
+            <video autoplay muted loop playsinline>
+                <source src="assets/medias/video2.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la vidéo.
+            </video>
+        </div>
+
+        <!-- Nouveau texte à la suite -->
+        <div class="histoire-text">
+            <h2>À la découverte de la République</h2>
+            <p>Plongez dans l'univers unique de la micronation, où glaciers, innovation et traditions polaires se rencontrent pour créer un monde à part.</p>
+                        <a href="https://fr.wikipedia.org/wiki/R%C3%A9publique_glaciaire" 
+               class="btn-documentaire" 
+               target="_blank" 
+               rel="noopener noreferrer">
+               Wiki
+            </a>
+        </div>
+
+        <!-- Image -->
+        <img src="https://i.pinimg.com/736x/91/58/73/91587395e9b211b843c9cac27f076294.jpg" alt="Glacier" class="glacier-image">
+
+    </div>
+</section>
+
+<!-- Nouvelle section indépendante -->
+<section id="histoire">
+    <div class="container">
+        <!-- Ici tu peux ajouter un autre contenu si besoin -->
+    </div>
+</section>
+
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; Adam NAICH - 2025</p>
+        </div>
+    </footer>
+
+    <script>
+        // Aggiungi interattività di base con JavaScript
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                item.style.transform = 'scale(1.05)';
+            });
+            item.addEventListener('mouseleave', () => {
+                item.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+/* styles.css */
+.top-blank {
+    display: flex;       /* pour placer les deux divs côte à côte */
+    width: 100%;
+    height: 110px;         /* bloc du haut*/
+}
+
+.logo {
+    position: absolute;
+    top: 10px;      /* distance du haut */
+    left: 10px;     /* distance du bord gauche */
+    height: 100px;  /* ajuste la taille du logo */
+    width: auto;
+    z-index: 10;    /* s’assure qu’il reste au-dessus des couleurs */
+}
+
+.left-color {
+    width: 70%;          /* 70% du bloc */
+    background-color: #41267b; /* couleur gauche */
+}
+
+.right-color {
+    width: 30%;          /* 30% du bloc */
+    background-color: #472e7b; /* couleur droite */
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    background-color: #41267b;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    position: relative;
+    height: 800px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Vidéo à droite */
+.video-container {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 80%;          /* largeur de la vidéo */
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Texte superposé sur la barre et la vidéo */
+.header-content {
+    position: absolute;
+    top: 50%;
+    left: 50px;
+    width: 100%;
+    transform: translateY(-50%);
+    color: #fff;
+    text-align: left;
+    z-index: 2;
+    font-family: 'Bebas Neue', sans-serif; /* ✅ police appliquée */
+}
+
+header h1 {
+    font-size: 4em;
+    margin: 0;
+    letter-spacing: 2px; /* optionnel, améliore la lisibilité */
+}
+
+header h1::before {
+    content: "";
+    position: absolute;
+    top: -20px;              /* distance entre la barre et le texte */
+    left: 0;
+    width: 100px;             /* longueur de la barre */
+    height: 3px;             /* épaisseur */
+    background-color: #fdfcf9; /* couleur dorée assortie à ta left-bar */
+    border-radius: 2px;      /* rend les extrémités plus douces */
+}
+
+header p {
+    font-size: 1em;
+    margin-top: 10px;
+    font-family: 'Times New Roman', serif; /* garde le style classique pour le sous-texte */
+}
+
+/* Image verticale dans la continuité de la left bar */
+.left-image {
+    position: absolute;
+    top: 910px; /* 🔥 commence juste après le header */
+    left: 0;
+    width: 304px; /* même largeur que la left bar */
+    height: 600px; /* ajuste selon la longueur de ton contenu */
+    background-image: url('assets/medias/left-image.jpg'); /* ton image */
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+#glacier {
+    background: linear-gradient(to bottom, #c7dae7, #c8d6de);
+    color: #fff;
+}
+
+#glacier .container {
+    position: relative;
+    text-align: left;     /* Aligne le texte à gauche */
+    max-width: 1000px;     /* Limite la largeur pour un rendu plus propre */
+    margin-left: 850px;   /* 🔥 décale le texte vers la droite (pour qu’il soit à côté de la left-image) */
+    padding-top: 150px;   /* Espace au-dessus du texte */
+}
+
+#glacier h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2em;       /* 🔥 taille du titre */
+    margin-bottom: 10px;
+    color: #41267b;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+#glacier h2::before {
+    content: "";
+    position: absolute;
+    top: -15px;
+    left: 0;
+    width: 80px;
+    height: 3px;
+    background-color: #41267b;
+    border-radius: 2px;
+}
+
+#glacier p {
+    font-size: 1em;     /* 🔥 agrandit le paragraphe */
+    color: #41267b;
+    line-height: 1.8;
+    max-width: 600px;     /* largeur lisible */
+}
+
+/* Bloc de texte principal après la left image */
+.intro-text {
+    margin-top: 300px;   /* 🔧 ajuste pour qu’il démarre juste sous la left image */
+    margin-left: -750px;   /* décalage pour qu’il ne soit pas sur la barre gauche */
+    max-width: 800px;
+    color: #fff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1em;
+    line-height: 1.3;
+    z-index: 2;
+    position: relative;
+}
+
+.histoire-text {
+    margin-top: 200px; /* tu peux ajuster la valeur pour descendre plus ou moins */
+}
+
+
+.glacier-image {
+    max-width: 100%;
+    height: auto;
+    margin-top: 700px;
+    border-radius: 0px;
+    box-shadow: 0 4px 8px rgba(151, 127, 223, 0.7);
+    transition: transform 0.3s ease;
+}
+
+.glacier-image:hover {
+    transform: scale(1.02);
+}
+
+footer {
+    background-color: #41267b;
+    color: #d4c3f3;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+    .interactive-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+    .gallery-item {
+        max-width: 300px;
+    }
+}
+
+/* ===== Bouton Documentaire sous le texte ===== */
+.btn-documentaire {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 36px;
+    font-size: 1.3em;
+    font-family: 'Bebas Neue', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 40px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-documentaire:hover {
+    background-color: #fff;
+    color: #41267b;
+    transform: scale(1.05);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.5);
+}
+
+
+/* Vidéo dans le corps, sous le texte */
+.body-video {
+    position: relative;
+    margin-top: -40px;     /* espace sous le texte */
+    margin-left: -100px;   /* décale vers la droite */
+    width: 600px;         /* largeur de la vidéo */
+    height: 350px;        /* hauteur de la vidéo */
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.body-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
